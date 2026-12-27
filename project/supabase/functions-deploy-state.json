@@ -1,0 +1,9 @@
+{
+  "projectId": "73954294",
+  "functions": {
+    "educrm-auth": {
+      "hasChanged": false,
+      "hash": "498882b62e36c4fc52a7a8012cc62a73c717077c7fc64c69a823dcfa08dbdddf"
+    }
+  }
+}

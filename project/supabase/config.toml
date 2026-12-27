@@ -1,0 +1,3 @@
+[functions.educrm-auth]
+verify_jwt = false
+entrypoint = "./functions/educrm-auth/index.ts"
